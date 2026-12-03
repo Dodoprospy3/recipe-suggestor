@@ -1,0 +1,17 @@
+.checkboxes-container label {
+    display: block;
+}
+
+.checkboxes-container {
+    display: inline-block;
+    border: 1px solid;
+}
+
+.submit-btn {
+    margin-top: 16px;
+    display: block;
+}
+
+.right-section {
+    display: inline-block;
+}
